@@ -14,7 +14,12 @@ public class App {
 
         tests.testCase01();
 
+        tests.testCase02();
         //END Tests
+
+        tests.testCase03();
+
+        tests.testCase04();
 
 
         tests.endTest(); // End your test by clearning connections and closing browser
