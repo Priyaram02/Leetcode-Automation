@@ -121,7 +121,7 @@ public class TestCases {
  public void testCase03() throws InterruptedException{
 
           System.out.println("start Test case: testCase03");
-Thread.sleep(5000);
+    Thread.sleep(5000);
    
    driver.get("https://leetcode.com/");
 
